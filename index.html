@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow 2</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1><span lang="en">How To</span></h1>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="#">პროექტის შესახებ</a></li>
+          <li class="nav-item"><a href="#">მოთხოვნები</a></li>
+          <li class="nav-item">
+            <a href="#"><span lang="en">EXPLORE</span></a>
+          </li>
+          <li class="nav-item"><a href="#">შესვლა</a></li>
+          <li class="nav-item">
+            <form class="search-form" role="search">
+              <input type="text" placeholder="Search..." aria-label="Search" />
+              <button type="submit" aria-label="Submit search">
+                <span lang="en">Search</span>
+              </button>
+            </form>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- ცალკე ვარჩიე პირველი სლაიდერის/ბანერის ჩასმა, 
+         ერთადერთია და ბარემ თვის კლასს მივცემ -->
+      <img src="images/სლაიდერი3.png" alt="" class="hero-slider" />
+      <section class="hero-section">
+        <div class="hero-content">
+          <h2>პოპულარული სტატიები</h2>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+        </div>
+        <!-- Load more button, ვინაიდან იდეა ის იქნება, 
+     რომ ახალი სტატიები გამოჩნდეს პირველ და მეორე სექციას შორის, 
+     "button" ვარჩიე, ვფიქრობდი <a href=""> შეიძლებოდა საკმარისი ყოფილიყო, 
+        თუ სხვა გვერდზე გადასვლა მენდომებოდა-->
+        <div class="load-more-container">
+          <button type="button" class="load-more-btn">
+            <span lang="en">Load More</span>
+          </button>
+        </div>
+      </section>
+      <section class="hero-section">
+        <div class="hero-content">
+          <h2>ბოლოს დამატებული</h2>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+          <article class="content-card">
+            <h3>სტატიის სათაური</h3>
+            <p>სტატიის აღწერა</p>
+            <a href="#"><span lang="en">more</span></a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-header">
+        <h2><span lang="en">How To</span></h2>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-sectiontitle">კონტაქტი</h3>
+        <address>
+          <p><a href="tel:+995322380802">+995 322 38 08 02</a></p>
+          <p><a href="mailto:info@lucapolare.com">info@lucapolare.com</a></p>
+        </address>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-sectiontitle">მისამართი</h3>
+        <address>
+          <p>მერაბ ალექსიძის ქუჩა 10. თბილისი</p>
+        </address>
+      </div>
+      <div class="social-links">
+        <a
+          href="https://facebook.com"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="images/facebook (2).svg" alt="Facebook Link" />
+        </a>
+        <a
+          href="https://instagram.com"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="images/instagram (1).svg" alt="Instagram Link" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
