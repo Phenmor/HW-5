@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Archy EDT";
+  src: url("../fonts/archyedt-thin-5cc5ccf2.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Archy EDT";
+  src: url("../fonts/archyedt-bold-70ddd367.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
